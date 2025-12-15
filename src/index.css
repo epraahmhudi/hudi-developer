@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', 'sans-serif';
+
+  --color-primary: #2563eb;
+  --color-secondary: #475569;
+  --color-dark: #0f172a;
+  --color-light: #f8fafc;
+}
+
+/* Custom variant for class-based dark mode if needed, but let's see if default works or if we need to force it. 
+   In v4, 'dark' variant responds to media query. To use class, we override it or add a new one. 
+   Let's try standard first, but the 'dark' variant in v4 is strictly media query unless configured. 
+   To support class strategy in v4: */
+@variant dark (&:where(.dark, .dark *));
+
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-light text-secondary dark:bg-dark dark:text-gray-100 transition-colors duration-300;
+  }
+}
