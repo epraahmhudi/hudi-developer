@@ -23,7 +23,7 @@ const Contact = () => {
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
                     {/* Contact Info */}
                     <div className="space-y-8">
-                        <div className="flex items-start space-x-4">
+                        <a href="mailto:epraahmmohamet@gmail.com" className="flex items-start space-x-4 hover:opacity-80 transition-opacity">
                             <div className="bg-primary/10 p-3 rounded-lg text-primary">
                                 <Mail size={24} />
                             </div>
@@ -31,8 +31,8 @@ const Contact = () => {
                                 <h3 className="text-xl font-bold text-dark dark:text-white mb-2">Email Me</h3>
                                 <p className="text-secondary dark:text-gray-400">epraahmmohamet@gmail.com</p>
                             </div>
-                        </div>
-                        <div className="flex items-start space-x-4">
+                        </a>
+                        <a href="https://wa.me/252907701253" target="_blank" rel="noopener noreferrer" className="flex items-start space-x-4 hover:opacity-80 transition-opacity">
                             <div className="bg-primary/10 p-3 rounded-lg text-primary">
                                 <Phone size={24} />
                             </div>
@@ -40,14 +40,14 @@ const Contact = () => {
                                 <h3 className="text-xl font-bold text-dark dark:text-white mb-2">Call Me</h3>
                                 <p className="text-secondary dark:text-gray-400">907701253</p>
                             </div>
-                        </div>
+                        </a>
                         <div className="flex items-start space-x-4">
                             <div className="bg-primary/10 p-3 rounded-lg text-primary">
                                 <MapPin size={24} />
                             </div>
                             <div>
                                 <h3 className="text-xl font-bold text-dark dark:text-white mb-2">Location</h3>
-                                <p className="text-secondary dark:text-gray-400">Somalia</p>
+                                <p className="text-secondary dark:text-gray-400">Remote</p>
                             </div>
                         </div>
                     </div>
